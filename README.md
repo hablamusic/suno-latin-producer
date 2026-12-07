@@ -193,6 +193,8 @@ Built by Vlad Yasinski: [roimobi.com](https://www.roimobi.com/?utm_source=github
 
 Code and skill: [MIT](LICENSE). Genre data and references in `references/`: CC BY 4.0 (attribution: UniqAI and HablaMusic). Based on [uniqaiapp/suno-producer](https://github.com/uniqaiapp/suno-producer).
 
+Which paths are MIT and which are CC BY 4.0: see [NOTICE](NOTICE).
+
 ---
 
 <div align="center"><sub>Made by <a href="https://hablamusic.com/?utm_source=github&utm_medium=readme&utm_campaign=suno-latin-producer">HablaMusic</a>: AI music generator and free DJ tools in English, Spanish and Portuguese.</sub></div>
